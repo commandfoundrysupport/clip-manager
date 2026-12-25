@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clip Manager support | Command Foundry</title>
+<meta name="description" content="Setup, keys, recording markers and troubleshooting for Clip Manager Pro and Clip Manager Basic.">
+<style>*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:#f5f7fa;color:#233247;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header{background:#14253c;color:white;border-bottom:3px solid #4d91d6}nav{max-width:1060px;margin:auto;padding:18px 24px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}nav strong{font-size:19px;letter-spacing:.03em;margin-right:auto}nav a{color:#e4efff;text-decoration:none;font-size:14px}main{max-width:1060px;margin:auto;padding:36px 24px 60px}h1,h2,h3{line-height:1.25;color:#14253c}h1{font-size:clamp(30px,5vw,46px);margin:0 0 18px}h2{margin:2em 0 .65em;font-size:25px}h3{font-size:20px}p{margin:.7em 0}a{color:#175d9f;text-underline-offset:3px}a:focus-visible{outline:3px solid #4d91d6;outline-offset:4px}.hero{background:white;border:1px solid #d9e1eb;border-radius:12px;padding:32px;box-shadow:0 3px 15px #14253c08}.eyebrow{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:#4b627c;font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:16px;margin:24px 0}.panel{background:white;border:1px solid #d9e1eb;border-radius:10px;padding:20px}.panel h3{margin:0 0 8px}.button{display:inline-block;background:#195f9e;color:white;padding:10px 18px;border-radius:7px;font-weight:600;text-decoration:none;margin-top:12px}.guide{background:white;border:1px solid #d9e1eb;border-radius:12px;padding:clamp(16px,4vw,40px);overflow-wrap:anywhere}.guide h2{border-top:1px solid #d9e1eb;padding-top:22px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:16px 0}th,td{text-align:left;vertical-align:top;border-bottom:1px solid #d9e1eb;padding:10px}th{background:#edf2f8;color:#14253c}code{background:#edf2f8;border-radius:4px;padding:2px 5px;font-size:.9em}pre{white-space:pre-wrap;background:#edf2f8;padding:14px;border-radius:6px}pre code{padding:0}footer{border-top:1px solid #d9e1eb;padding:24px;color:#4b627c;font-size:13px;max-width:1060px;margin:auto}.small{font-size:14px;color:#4b627c}li{margin:.35em 0}@media(max-width:600px){nav{gap:12px}nav strong{width:100%}.hero{padding:22px}main{padding:24px 14px 40px}}.panel ol,.panel ul{margin:.4em 0;padding-left:1.4em}.panel h3:not(:first-child){margin-top:22px}h2,h3{scroll-margin-top:1rem}</style>
+</head>
+<body>
+<header><nav aria-label="Main navigation"><strong>Command Foundry</strong><a href="#setup">Setup</a><a href="#keys">Keys</a><a href="#markers">Markers</a><a href="#troubleshooting">Troubleshooting</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero">
+<p class="eyebrow">Command Foundry · Product support</p>
+<h1>Clip Manager Pro and Clip Manager Basic</h1>
+<p>Play, save or delete your newest recording from your Stream Deck. Clip Manager Pro can also mark moments while OBS records and create marker files for Adobe Premiere Pro and DaVinci Resolve.</p>
+<p class="small">Windows 10 or later · Stream Deck 7.1 or later · Marketplace availability pending</p>
+<a class="button" href="#setup">Set up Clip Manager</a>
+</section>
+
+<h2>Which version do I have?</h2>
+<div class="table-wrap"><table>
+<tr><th>Feature</th><th>Basic</th><th>Pro</th></tr>
+<tr><td>Play, save, delete and discard MP4 and MKV recordings</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Up to ten saved clip folders</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Good Take, Retake, Highlight and Custom Marker keys for OBS</td><td>No</td><td>Yes</td></tr>
+<tr><td>Marker files for Premiere Pro and DaVinci Resolve, plus a CSV list</td><td>No</td><td>Yes</td></tr>
+</table></div>
+
+<h2 id="setup">Setup</h2>
+<section class="panel">
+<ol>
+<li>In Stream Deck, find Clip Manager in the actions list and drag the keys you want onto your Stream Deck. Include <strong>Settings</strong>.</li>
+<li>Press <strong>Settings</strong>. The settings page opens in your web browser.</li>
+<li>Choose your <strong>recording folder</strong>, where OBS or another app saves its MP4 or MKV files. Clip Manager doesn’t look inside subfolders.</li>
+<li>Add at least one <strong>saved clips folder</strong>. It must be different from the recording folder.</li>
+<li>Pick the <strong>active folder</strong>. This is where Save Latest moves your clips.</li>
+<li>Click <strong>Save Settings</strong>.</li>
+</ol>
+<p>Try it first with a recording you don’t need.</p>
+</section>
+
+<h2 id="keys">What each key does</h2>
+<h3>Basic and Pro</h3>
+<div class="table-wrap"><table>
+<tr><th>Key</th><th>What it does</th></tr>
+<tr><td><strong>Play Latest</strong></td><td>Opens the newest recording in your default Windows video player.</td></tr>
+<tr><td><strong>Save Latest</strong></td><td>Moves the newest recording to the active folder. If that folder already has a file with the same name, nothing is moved or overwritten.</td></tr>
+<tr><td><strong>Delete Reviewed</strong></td><td>Sends the recording you last opened with Play Latest to the Recycle Bin.</td></tr>
+<tr><td><strong>Discard Latest</strong></td><td>Sends the newest recording to the Recycle Bin without playing it first.</td></tr>
+<tr><td><strong>Settings</strong></td><td>Opens the settings page.</td></tr>
+</table></div>
+<p><strong>Matching MKV files:</strong> if an MP4 has an MKV with the same name, saving or deleting the MP4 also sends the MKV to the Recycle Bin. You can turn this off in Settings.</p>
+<h3>Pro only</h3>
+<div class="table-wrap"><table>
+<tr><th>Key</th><th>What it does while OBS is recording</th></tr>
+<tr><td><strong>Good Take</strong></td><td>Marks a take you want to keep.</td></tr>
+<tr><td><strong>Retake</strong></td><td>Marks a take you plan to redo.</td></tr>
+<tr><td><strong>Highlight</strong></td><td>Marks an important moment.</td></tr>
+<tr><td><strong>Custom Marker</strong></td><td>Adds a marker with your own name and color. Select the key in Stream Deck to set them. Each key can be different.</td></tr>
+</table></div>
+
+<h2 id="markers">Recording markers (Pro)</h2>
+<div class="grid">
+<section class="panel"><h3>Connect to OBS</h3><ol>
+<li>In OBS, open <strong>Tools → WebSocket Server Settings</strong> and turn on the server.</li>
+<li>In Clip Manager Settings, enter the OBS port (normally 4455) and password.</li>
+<li>Click <strong>Connect / Update Password</strong>.</li></ol>
+<p>Clip Manager saves the password and reconnects when OBS is running. OBS must be on the same PC.</p></section>
+<section class="panel"><h3>Mark a recording</h3><ol>
+<li>Start recording in OBS.</li><li>Press a marker key at each moment you want to find later.</li><li>Stop recording. Clip Manager creates the marker files.</li></ol>
+<p>To find the files, open Settings and click <strong>Open Export Folder</strong>.</p></section>
+</div>
+<div class="grid">
+<section class="panel"><h3>Premiere Pro</h3><p>Choose <strong>File → Import</strong> and select the <code>.xml</code> file. It adds a sequence named “Review” followed by the recording name, with your markers on the clip.</p></section>
+<section class="panel"><h3>DaVinci Resolve</h3><ol>
+<li>Create a timeline from your recording. Its frame rate must match the recording, and it must start at 01:00:00:00.</li>
+<li>Open the <strong>Edit</strong> page (Shift+4). The import option may not appear on the Cut page.</li>
+<li>In the Media Pool, right-click the timeline and choose <strong>Timelines → Import → Timeline Markers from EDL</strong>.</li>
+<li>Select the <code>.edl</code> file.</li></ol></section>
+</div>
+<p><strong>Supported recordings:</strong> MP4 or MKV with a constant frame rate, saved as one file. The Resolve file is available for 24, 25, 30, 50 and 60 fps, including 23.976, 29.97 and 59.94.</p>
+
+<h2 id="troubleshooting">Troubleshooting</h2>
+<section class="panel">
+<h3>A key shows an alert</h3><p>For the play, save and delete keys, read the message that appears in Windows. For marker keys, check that OBS is connected, recording and not paused.</p>
+<h3>“Recording is still being written, is locked, or is not writable”</h3><p>Stop recording, close your video player, wait a few seconds and try again.</p>
+<h3>“No reviewed clip”</h3><p>Press Play Latest first. Delete Reviewed only works on a clip you’ve opened that way.</p>
+<h3>Delete or Discard won’t work on an external or network drive</h3><p>These keys only work on drives that Windows treats as local fixed drives. Move your recording folder to one, or delete the file in File Explorer.</p>
+<h3>Clip Manager won’t connect to OBS (Pro)</h3><p>Check that OBS is open and its WebSocket server is on. If you changed the OBS password, enter the new one and click <strong>Connect / Update Password</strong>.</p>
+<h3>No marker files appeared (Pro)</h3><p>Check that you placed at least one marker. Files aren’t created if OBS split the recording into several files or if the frame rate varies.</p>
+<h3>There’s no .edl file (Pro)</h3><p>The recording’s frame rate isn’t one that the Resolve file supports. The Premiere and CSV files are still created.</p>
+</section>
+
+<h2 id="privacy">Your files and privacy</h2>
+<section class="panel"><ul>
+<li>Clip Manager works on your PC. It doesn’t upload your recordings and doesn’t need an account.</li>
+<li>Pro saves your OBS password in the plugin’s Stream Deck settings on your PC.</li>
+<li>Settings and a log file are stored in your Windows <code>%LOCALAPPDATA%</code> folder, in <code>Command_Foundry_Clip_Manager_Pro</code> or <code>Command_Foundry_Clip_Manager_Basic</code>. The log includes file names and folder paths.</li>
+</ul></section>
+
+<h2 id="ai">AI disclosure</h2>
+<p>Designed and tested by Command Foundry. AI assisted with coding, documentation, and some images and video.</p>
+
+<h2 id="contact">Contact support</h2>
+<p>Email <a href="mailto:commandfoundrysupport@gmail.com">commandfoundrysupport@gmail.com</a>. Tell us whether you have Basic or Pro, your plugin, Windows and Stream Deck versions, which key you pressed, and any message you saw. For marker problems, include your OBS version.</p>
+<p>Please don’t send passwords or private recordings, and remove any private folder names from logs or screenshots.</p>
+</main>
+<footer>Clip Manager is made by Command Foundry, an independent developer. It is not affiliated with or endorsed by Elgato, OBS Project, Adobe or Blackmagic Design. Product names are trademarks of their respective owners and are used only to describe compatibility.</footer>
+</body>
+</html>
